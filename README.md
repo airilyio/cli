@@ -21,16 +21,25 @@ program your scripts run.
 
 ### Homebrew
 
-Use the [official tap](https://github.com/airilyio/homebrew-tap) on macOS or Linux.
+On macOS or Linux with Homebrew 6 or later, add the
+[airily.io tap](https://github.com/airilyio/homebrew-tap) once and trust
+only the `airilyio` formula.
 
 ```sh
-brew install airilyio/tap/airilyio
-airilyio --version
-brew test airilyio/tap/airilyio
+brew tap airilyio/tap
+brew trust --formula airilyio/tap/airilyio
 ```
 
-Use `brew upgrade airilyio/tap/airilyio` to update and
-`brew uninstall airilyio/tap/airilyio` to remove the command.
+Then use the short name.
+
+```sh
+brew install airilyio
+airilyio --version
+brew test airilyio
+```
+
+You can also install directly with `brew install airilyio/tap/airilyio`.
+Use `brew upgrade airilyio` to update and `brew uninstall airilyio` to remove it.
 
 ### Windows
 
