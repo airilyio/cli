@@ -19,6 +19,26 @@ program named `airilyio`, keep this CLI in a separate directory and invoke
 it by its full path. Avoid replacing an existing binary or changing which
 program your scripts run.
 
+### Homebrew
+
+Use the [official tap](https://github.com/airilyio/homebrew-tap) on macOS or Linux.
+
+```sh
+brew install airilyio/tap/airilyio
+airilyio --version
+brew test airilyio/tap/airilyio
+```
+
+Use `brew upgrade airilyio/tap/airilyio` to update and
+`brew uninstall airilyio/tap/airilyio` to remove the command.
+
+### Windows
+
+Use the x64 or ARM64 archive below. The [WinGet submission](https://github.com/microsoft/winget-pkgs/pull/508026)
+uses the identifier `airilyio.CLI`. Check the community catalog with
+`winget show --exact --id airilyio.CLI --source winget` before relying on
+WinGet for installation.
+
 ### GitHub Releases
 
 Download a [v0.1.0 archive and SHA256SUMS](https://github.com/airilyio/cli/releases/tag/v0.1.0).
